@@ -1,0 +1,9 @@
+{
+  "name": "hidden-ai",
+  "version": "1.0.0",
+  "description": "Browser extension that screenshots a page, asks Claude, and overlays the answer.",
+  "private": true,
+  "scripts": {
+    "test": "node --env-file=.env --test \"test/**/*.test.js\""
+  }
+}

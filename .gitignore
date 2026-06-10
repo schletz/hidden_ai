@@ -1,0 +1,6 @@
+# Secrets — contains the Claude API key, must never be committed.
+.env
+
+# Dependencies and local temporary files.
+node_modules/
+*.tmp.json

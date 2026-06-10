@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Question Helper",
+  "version": "1.0.0",
+  "description": "Reads questions, asks Claude, and shows the answer in an overlay. Does not tick answers automatically.",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "host_permissions": ["https://api.anthropic.com/*"],
+  "background": {
+    "service_worker": "src/background.js"
+  },
+  "action": {
+    "default_popup": "src/popup.html",
+    "default_title": "Question Helper"
+  },
+  "options_page": "src/options.html"
+}
